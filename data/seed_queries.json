@@ -1,0 +1,12 @@
+[
+  {"id": "hand_001", "question": "What are the main causes and effects of climate change?", "category": "causal"},
+  {"id": "hand_002", "question": "How does Python compare to Rust for systems programming?", "category": "comparative"},
+  {"id": "hand_003", "question": "What is the relationship between inflation and unemployment?", "category": "multi_entity"},
+  {"id": "hand_004", "question": "How has artificial intelligence evolved since 2020?", "category": "temporal"},
+  {"id": "hand_005", "question": "Is coffee good or bad for health according to research?", "category": "contradiction_prone"},
+  {"id": "hand_006", "question": "What caused the fall of the Roman Empire?", "category": "causal"},
+  {"id": "hand_007", "question": "How do solar panels compare to wind turbines for home energy?", "category": "comparative"},
+  {"id": "hand_008", "question": "What is the connection between diet, exercise, and longevity?", "category": "multi_entity"},
+  {"id": "hand_009", "question": "How has remote work changed since the COVID-19 pandemic?", "category": "temporal"},
+  {"id": "hand_010", "question": "Do eggs raise cholesterol levels or are they safe to eat daily?", "category": "contradiction_prone"}
+]

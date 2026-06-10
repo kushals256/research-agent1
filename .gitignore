@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+*.egg-info/
+
+# Large artifacts (hosted on Hugging Face)
+lora_adapter/
+data/train_data.jsonl
+data/eval_data.jsonl
+data/hotpot_traces.jsonl
+data/fever_traces.jsonl
+outputs/
+
+# Keep eval summary only (full per-run JSONs are reproducible)
+eval/results/baseline_30.json
+eval/results/lora_adapter_30.json
+eval/results/ollama_compare_fast.json
+eval/results/ollama_compare_3.json

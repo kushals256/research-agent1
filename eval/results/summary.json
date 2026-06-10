@@ -1,0 +1,40 @@
+{
+  "rule_based_eval_30_examples": {
+    "baseline": {
+      "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "overall_pct": 66.1,
+      "by_skill": {
+        "follow_up_queries": 100.0,
+        "gap_detection": 100.0,
+        "synthesis": 100.0,
+        "search_planning": 80.0,
+        "decomposition": 66.7,
+        "contradiction_identification": 33.3,
+        "evidence_extraction": 8.3
+      },
+      "file": "eval/results/baseline_30.json"
+    },
+    "fine_tuned": {
+      "model": "lora_adapter",
+      "overall_pct": 67.8,
+      "delta_vs_baseline": 1.7,
+      "by_skill": {
+        "follow_up_queries": 100.0,
+        "gap_detection": 100.0,
+        "synthesis": 100.0,
+        "search_planning": 80.0,
+        "decomposition": 66.7,
+        "contradiction_identification": 33.3,
+        "evidence_extraction": 16.7
+      },
+      "file": "eval/results/lora_adapter_30.json"
+    }
+  },
+  "ollama_judge_compare": {
+    "mode": "fast (1 question, 1 loop iteration)",
+    "judge_model": "llama3.2:1b",
+    "loop_wins": "0/1",
+    "file": "eval/results/ollama_compare_fast.json",
+    "note": "Full 3-question compare takes ~25-30 min on CPU; use --fast for ~3 min"
+  }
+}
